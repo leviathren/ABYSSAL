@@ -1,0 +1,255 @@
+:root {
+    /** TEXT **/
+    --textcolor: #969696;
+    --link: #969696;
+    --linkhov:#00aa88;
+
+    /** CONTAINERS **/
+    --moonbg: rgba(0, 0, 0, 0.74);
+    --border: 1px solid #101010;
+    --shadow: 0 0 6px #141414;
+
+    /** BUTTONS **/
+    --btnbg: rgb(34, 34, 34);
+    --btnbghov: rgb(46, 46, 46);
+    --btnfonthov: rgb(190, 190, 190);
+    --btnborder: none;
+    --btnshadow: 0 0 6px #101010;
+
+    /** NAV BUTTONS **/
+    --navbg: rgba(0, 0, 0, 0.6);
+    --navbghov: rgba(24, 24, 24, 0.6);
+    --navfonthov: rgb(180, 180, 180);
+
+    /** OTHER **/
+    --accent: rgb(14, 14, 14);
+    --divider: rgb(54, 54, 54);
+    --ease: 0.5s ease;
+    --imgfilter: grayscale(1)brightness(0.7);
+    --input: rgb(36, 36, 36);
+}
+
+::-webkit-scrollbar {
+    background-color: var(--navbghov);
+    width: 4px;
+    height: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--divider);
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--navbghov);
+}
+
+::selection {
+    background: var(--textcolor);
+    color: var(--moonbg);
+}
+
+* {
+    transition: var(--ease);
+}
+
+body {
+    background: var(--moonbg);
+    font-family: 'fira mono', 'lucida console', monospace;
+    font-size: 0.8rem;
+    color: var(--textcolor);
+}
+
+#main {
+    background: var(--moonbg);
+}
+
+#top_banner {
+    display: none;
+}
+
+#background {
+    height: calc(100% - 45px) !important;
+    padding: 10px;
+    border: var(--border);
+    box-shadow: var(--shadow);
+}
+
+.allMessages {
+    display: inline-block;
+    padding: 8px;
+    margin: 5px;
+    border: var(--border);
+    box-shadow: var(--shadow);
+}
+
+.sent {
+    background: var(--navbghov);
+}
+
+.recieved {
+    background: var(--btnbg);
+}
+
+#textInput {
+    padding: 10px;
+}
+
+#input {
+    background: var(--input);
+    color: var(--textcolor);
+}
+
+#input:empty::before {
+ content: "Send a message...";
+ color: #777;
+}
+
+#is_typing {
+    background: var(--btnbghov);
+}
+
+#emojiTrayToggle {
+    filter: invert(1);
+    right: 15px !important;
+    top: 10px !important;
+}
+
+#emojiTray {
+    width: 100% !important;
+    background: var(--accent) !important;
+    padding: 8px !important;
+    border-top: 1px solid var(--divider) !important;
+}
+
+.senderInfo {
+ font-style: italic;
+}
+
+.owner {
+    background-color: #00aa88;
+}
+
+.mod {
+    background-color: #18705f;
+}
+
+.senderInfo:has(.mod):after {
+ content: " ";
+ height: 10pt;
+ width: 10pt;
+ background: transparent;
+ border-radius: 50%;
+ background-image: url(decor/twitchmod.png);
+ background-size: 100% 100%;
+ margin-left: 5px;
+ filter: contrast(1.5);
+}
+
+.ctxMenu {
+    background: var(--accent) !important;
+}
+
+.ctxMenuOption {
+    background: var(--accent) !important;
+    color: var(--textcolor) !important;
+    border-radius: 0 !important;
+    border-bottom: 1px solid var(--btnbg);
+}
+
+#scrollToBottom {
+    bottom: 60px !important;
+    background: var(--navbghov) !important;
+    color: var(--textcolor) !important;
+    padding: 4px 6px !important;
+    border: var(--btnborder) !important;
+    border-radius: 0 !important;
+}
+
+#scrollToBottom:hover {
+    background: var(--btnbg) !important;
+    box-shadow: var(--btnshadow) !important;
+}
+
+#replyBanner {
+    background: var(--moonbg);
+    padding: 4px 6px !important;
+    border-radius: 0 !important;
+}
+
+#replyBanner span:last-child {
+    background: var(--btnbg);
+    padding: 4px 6px;
+    border: var(--btnborder);
+}
+
+#replyBanner span:last-child:hover {
+    background: var(--btnbghov);
+    box-shadow: var(--btnshadow);
+}
+
+/* SETTINGS PAGE */
+
+#settings {
+  filter: invert(1) drop-shadow(0 0 2px #000);
+}
+
+#settingsMenu {
+    background: var(--accent);
+    overflow: visible;
+}
+
+#loginBanner {
+    background: var(--btnbg) !important;
+    font-family: 'fira mono', monospace !important;
+    color: var(--textcolor) !important;
+}
+
+#name {
+    background: var(--input);
+    color: var(--textcolor);
+    padding: 2px;
+    border: var(--border);
+}
+
+#name::focus {
+    border: var(--border);
+    box-shadow: var(--shadow);
+}
+
+#save {
+    background: var(--btnbg);
+    font-family: 'fira mono', monospace;
+    color: var(--textcolor);
+    padding: 8px 25px;
+    border: var(--btnborder);
+    box-shadow: var(--btnshadow);
+    margin: 5px;
+    transition: var(--ease);
+}
+
+#save:hover {
+    background: var(--btnbghov);
+    color: var(--btnfonthov);
+}
+
+#settingsMenu hr {
+  height: 2px;
+  width: 100%;
+  margin: auto;
+  background-color: var(--divider);
+  border: none;
+}
+
+#closeSettingsBtn {
+    background: var(--btnbg);
+    font-family: 'fira mono', monospace;
+    color: var(--textcolor);
+    padding: 10px auto;
+    border: var(--btnborder);
+    transition: var(--ease);
+}
+
+#closeSettingsBtn:hover {
+    background: var(--btnbghov);
+    color: var(--btnfonthov);
+}
