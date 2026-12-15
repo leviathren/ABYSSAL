@@ -1,5 +1,5 @@
 <!------------------------------------------------
-Theme: Starry
+Theme: Starry 2.0
  
 Made by Leviathren with love and sleepless nights
  
@@ -9,269 +9,216 @@ Javascript sources and credits at the end
 <!DOCTYPE html>
 <html lang="en">
     
+    <style></style>
+    
     <head>
     
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
         <link rel="icon" type="image/png" href="decor/blacksparkle.gif">
-        <link rel="stylesheet" href="home.css">
+        <link rel="stylesheet" href="homenew.css">
         <link rel="stylesheet" href="fonts.css">
         <link rel="stylesheet" href="https://code.cdn.mozilla.net/fonts/fira.css">
-        
-        <title>Abyssal</title>
+        <script src="https://iframe.chat/scripts/main.min.js"></script>
 
+        <title>ABYSSAL</title>
+        
     </head>
     
     <body id="body" class="default">
-        
         <div class="stars"></div>
-        
-        <div class="orbit">
-            
-            <div class="shuttle">
-                
-                <div class="capsule" style="height: 90px;">
-                    
-                    <h1>Abyssal Zone.....</h1>
-                    
-                    <p style="float: right; font-size: 1rem;">BIGOTS ARE NOT WELCOME</p>
-                    
-                </div>
-                
-            </div>
-            
-            <div class="leftfield">
-                
-                <div id="icon" class="capsule"><img class="asteroid" src="art/anxietycat.png" style="width: 100%;"></div>
-                
-                <div class="capsule" id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content" style="display: inline;"></div></div><script src="https://status.cafe/current-status.js?name=leviathren" defer></script>
 
-                <div class="capsule">
-                    
-                    <p><span class="currently">12-3-2026</span>Updated home and about page.</p>
-                    
-                </div>
-                
-                <div class="capsule">
-                    <p>The site buttons. Please don't hotlink. <a href="https://blog.hubspot.com/website/hotlinking" target="_blank" class="smt-current-element" title="what is hotlinking?" style="text-decoration: none;">[?]</a></p>
-                    <img class="asteroid" src="/btns/leviathrenbutton.gif">
-                    <img class="asteroid" src="/btns/ABYSSALbtn.gif">
-                </div>
-                
-                <div class="capsule">
-                    <p class="visitor-count"><a href="https://netfriend.neocities.org/visitor-count/" target="_blank" style="text-decoration: none;">&#10022;</a> You are visitor: </p>
+        <div class="universe">
+            <div class="galaxy">
+                <header>
+                    <h1>Abyssal Zone</h1>
+                    <p style="font-size:1.2rem;margin-left:10px;">BIGOTS NOT WELCOME</p>
+                </header>
+                <div class="left">
+                        <img id="pfp" style="width:230px;" src="art/anxietycat.png">
 
-                    <div class="updated">
-                        <p><a href="https://goblin-heart.net/sadgrl/learn/articles/last-update-visitors" target="_blank" style="text-decoration: none;">&#10022;</a> Last Updated: <span id="lastupdate" title="DD/MM/YYYY"></span></p>
-                    </div>
-                    
-                    <p><a title="A map for your exploration." href="sitemap.html">Sitemap</a></p>
+                        <button id="theme" onclick="toggleTheme('light')" title="Brighten things up.">Face the Sun?</button>
 
-                </div>
-                
-            </div>
-            
-            <div class="central">
-                
-                <div class="capsule">
-                    <p>Welcome.</p>
-                    <p>You have now drifted into the Abyssal Zone. This internet outpost is a collection of all things that interest the webmaster and a project dedicated to the <a href="https://thoughts.melonking.net/guides/introduction-to-the-web-revival-1-what-is-the-web-revival" target="_blank">Web Revival</a>.</p>
-                </div>
-                
-                <div class="rocket">
-                
-                    <div class="capsule">
-                    
-                        <p>Featured</p>
-                        <p><span class="currently">Page:</span><a href="music.html">CD Player</a></p>
-                        <p><span class="currently">Font:</span><a href="https://github.com/mozilla/Fira" target="_blank">Fira Mono</a></p>
-                        <p><span class="currently">Community:</span><a href="https://32bit.cafe" target="_blank">32bit.cafe</a></p>
-                        <p><span class="currently">Article:</span><a href="hhttps://sanctuaries.noaa.gov/news/dec20/stony-coral-tissue-loss-disease.html" target="_blank">Combating Coral Disease</a></p>
-                    
-                    </div>
-                
-                    <div class="capsule">
-                        
-                        <p>Currently</p>
-                        <p><span class="currently">Watching:</span>A Knight of the Seven Kingdoms</p>
-                        <p><span class="currently">Reading:</span>Into the Drowning Deep</p>
-                        <p><span class="currently">Playing:</span>Marvel Rivals</p>
-                        <p><span class="currently">Coding:</span>Not much</p>
-                    
-                    </div>
-                    
-                </div>
-                <div class="capsule" style="text-align: center;">✧ --- <a href="hallofrock.html">ENTER THE HALL OF ROCK</a> --- ✧</div>
-                
-                <div class="rocket">
-                
-                    <div class="capsule">
-                    
-                        <p>"Just like how there are rules and expectations for how to behave in public due to our social contract, there are expectatoins for how people are to act in online spaces as well. Because there is no governing body that enforces rules across the entire internet, it is up to us..."</p>
-                        <p style="text-align: right; font-style: oblique; margin: 0;"><a href="https://leviathren.neocities.org/blog#boundaries">Read More</a></p>
-                    
-                    </div>
-                    
-                    <div class="capsule">
-                        
-                        <div id="musicplayer">
+                        <nav>
                             
-                            <img id="saturn" class="asteroid" src="decor/saturna.gif">
+                            <button class="tablinks" onclick="openTab(event, 'Me')">Me</button>
+                                <div id="Me" class="tabcontent">
+                                    
+                                    <a title="Curious about me?" href="about.html">About</a>
+                                    <a title="My kofi" href="https://ko-fi.com/leviathren/shop" target="_blank">Sticker Shop</a>
+                                    <a title="Thing's I've made." href="crafts.html">Craft Studio</a>
+                                    <a title="Thoughts." href="blog.html">Blog</a>
+                                    <a title="What I'm listening to." href="music.html">CD Player</a>
+                                    <a title="My guitar pixel club!" href="hallofrock.html">Hall of Rock</a>
+                                
+                                </div>
 
-                        <div>
-                        <marquee scrollamount="4" class="songtitle"></marquee>
+                            <button class="tablinks" onclick="openTab(event, 'You')">You</button>
+                                <div id="You" class="tabcontent">
+                                    
+                                    <a title="Free materials for you to use." href="f2u.html">F2U</a>
+                                    <a title="IMAGE HEAVY. Check out these cool sites!" href="buttons.html">Net Neighbors</a>
+                                    <a title="Pixel clubs I'm in." href="pixels.html">Pixel Clubs</a>
+                                    <a title="A bookmark page with links off this site." href="links.html">Surf the Web</a>
+                                    <a title="Stamps, buttons, blinkies, etc." href="collections.html">Web Graphics</a>
+                                    <a title="Sign your soul away - or say something nice." href="guest.html">Guestbook</a>
+                                
+                                </div>
+
+                            <button class="tablinks" onclick="openTab(event, 'Site')">Site</button>
+                                <div id="Site" class="tabcontent">
+                                    
+                                    <a title="What's new." href="updates.html">Newsletter</a>
+                                    <a title="Old themes and layouts." href="layouts.html">Archives</a>
+                                    <a title="If you don't wanna get lost." href="sitemap.html">Sitemap</a>
+                                    <a href="credits.html">Info &amp; Credits</a>
+                                
+                                </div>
+
+                            <button class="tablinks" onclick="openTab(event, 'Seasonal')">Seasonal</button>
+                                <div id="Seasonal" class="tabcontent">
+                                    
+                                    <a title="Love on the web." href="val24.html">My Valentine</a></li>
+                                    <a title="Care for a scare?" href="haunt.html">Sleepy Hollow</a></li>
+                                    <a href="https://32bit.cafe/holidays2023/display/" target="_blank">32Bitmas</a></li>
+                                
+                                </div>
+
+                        </nav>
+
+                        <div class="moon">
+                            <p>The site buttons. Please don't hotlink. <a href="https://blog.hubspot.com/website/hotlinking" target="_blank" class="smt-current-element" title="what is hotlinking?" style="text-decoration: none;">[?]</a></p>
+                            <img src="btns/leviathrenbutton.gif">
+                            <img  src="btns/ABYSSALbtn.gif">
                         </div>
 
-
-                        <table class="controls">
-                            <tr>
-                                <td>
-                                    <div class="prev-track playbtn" onclick="prevTrack()">&#9198;</div>
-                                </td>
-                                <td>
-                                    <div class="playpause-track playbtn" onclick="playpauseTrack()" >&#9205;</div>
-                                </td>
-                                <td>
-                                    <div class="next-track playbtn" onclick="nextTrack()">&#9197;</div>
-                                </td>
-                            </tr>
-                        </table>
-
-                        <div class="seeking">
-                            <div class="current-time">00:00</div>
-
-                            <input type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
-
-                            <div class="total-duration">0:00</div>
+                        <div class="moon">
+                            <p>Site hits: <span style="font-size: 0.6rem;">reset because proxy server died :(</span></p>
+                            <a title="hit-counter.net" href="http://www.hit-counter.net"><img src="http://www.hit-counter.net/counter.php?action=count&style=ariali&padding=0&id=leviathren.neocities.org" alt="Hit counter" border="0"></img></a>
                         </div>
 
-                        <audio id="music" src=""></audio> 
+                </div>
+
+                <main>
+                    <section class="moon">
+                        <p>Welcome.</p>
+                        <p>You have now drifted into the Abyssal Zone. This internet outpost is a collection of all things that interest the webmaster and a project dedicated to the <a href="https://thoughts.melonking.net/guides/introduction-to-the-web-revival-1-what-is-the-web-revival" target="_blank">Web Revival</a>.</p>
+                    </section>
+
+                    <div class="planet">
+                        <section class="moon">
+                            <h3>Featured</h3>
+                            <p>Page: <a class="currently" href="music.html">CD Player</a></p>
+                            <p>Font: <a class="currently" href="https://github.com/mozilla/Fira" target="_blank">Fira Mono</a></p>
+                            <p>Community: <a class="currently" href="https://32bit.cafe" target="_blank">32bit.cafe</a></p>
+                            <p>Article: <a class="currently" href="hhttps://sanctuaries.noaa.gov/news/dec20/stony-coral-tissue-loss-disease.html" target="_blank">Combating Coral Disease</a></p>                    
+                        </section>
+                        <section class="moon">
+                            <h3>Currently</h3>
+                            <p>Watching: <span class="currently">YouTube videos</span></p>
+                            <p>Reading: <span class="currently">Ninth House</span></p>
+                            <p>Playing: <span class="currently">Minecraft</span></p>
+                            <p>Coding: <span class="currently">Not much</span></p>                    
+                        </section>
                     </div>
-                </div>
-                
-                </div>
-                
-                <div id="badges">
 
-                     <img class="asteroid" src="btns/lesbianbtn.png">
-                     <img class="asteroid" src="btns/palestine.gif">
-                     <img class="asteroid" src="btns/nop.gif">
-                     <img class="asteroid" src="btns/notforchildren.jpg">
-                     <img class="asteroid" src="btns/dontfeedai.gif">
+                    <article>
+                        <section class="moon">
+                            <h2>What is the Web Revival?</h2>
+                            <p>The web revival is using the internet with intention, being creative and applying our own personalities and style, and rejecting corporate control and constant advertisement. Here, you are in control of what you see, clicking on what interests you instead of having content shown to you by an algorithm that collects your data in order to guess what you might enjoy, and keeping you hooked on your phone with an endless feed.</p>
+                        </section>
+                        <section class="moon">
+                            <h2>How do you join?</h2>
+                            <p>You're already here. Browsing personal webpages is already slowing down and surfing the web manually, so congratulations you've done it! If you want to make a site of your own, there are plenty of ways to do it and tons of free resources to use. <strong>Just don't use AI. Please.</strong> I've gathered a few helpful links <a href="links.html">here</a> where you can get started, and don't forget YouTube has lots of great coding tutorials if you need help! There are even free layout builders from fellow net neighbors, like <a href="https://codepen.io/sadness97/full/XJbLxNj">this one</a> by <a href="https://sadgrl.online/">sadgrl</a>.</p>
+                        </section>
+                    </article>
 
-                 </div>
+                    <div class="moon" style="text-align: center;">✧ --- <a title="Guitar pixel club" href="hallofrock.html">ENTER THE HALL OF ROCK</a> --- ✧</div>
+                    
+                    <div id="buttons" class="moon">
 
-                 <div id="crew">
-                    <iframe id="cbox" src="https://www3.cbox.ws/box/?boxid=3531613&boxtag=B2PQvw"></iframe>
-                
-                    <div id="neighbors"><a title="Net Neighbors" href="buttons.html"><img class="asteroid" src="decor/creepyhouse.gif"></a></div>
+                        <img src="btns/bisexual.png">
+                        <img src="btns/palestine.gif">
+                        <img src="btns/nop.gif">
+                        <img src="btns/notforchildren.jpg">
+                        <img src="btns/dontfeedai.gif">
+
+                    </div>
+
+                    <div class="moon" style="margin-bottom:0;">
+                        <h3>Chat Room</h3>
+                        <p>Set your name in the settings window by clicking the cog symbol top right. Be respectful to each other.</p>
+                    </div>
+                    <iframe src="https://iframe.chat/embed?chat=39976733" id="chattable"></iframe>
+
+                    <div class="moon"><p style="text-align: center;">Coded by <span title="That's me">Leviathren</span> ✧ Hosted on <a href="https://neocities.org/" target="_blank">Neocities</a> &copy; 2023 - 2026</p><p style="text-align:center;">Deployed via <a href="https://github.com/leviathren/ABYSSAL" target="_blank">Github</a> using <a href="https://missmoss.neocities.org/" target="_blank">Miss Moss's</a> <a href="https://github.com/burned-salmon/deploy-to-neocities-template" target="_blank">template</a></p>
+                    </div>
+                </main>
+
+                <div class="right">
+                    <div class="moon" id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div><script src="https://status.cafe/current-status.js?name=leviathren" defer></script>
+
+                    <div class="moon">
+                        
+                        <h3>UTC</h3>
+                        <iframe style="margin:5px;" src="https://free.timeanddate.com/clock/ia7pxwvj/n1440/fn12/fs12/fc969696/tct/pct/ahl/tt0/tw0/tm1/th2/ts1/tb4" frameborder="0" width="89" height="31" allowtransparency="true"></iframe>
+
+                        <hr>
+                        
+                        <h3>Abyssal Time</h3>
+                        <iframe style="margin:5px;" src="https://free.timeanddate.com/clock/ia7pxwvj/n224/fn12/fs12/fc969696/tct/pct/ahl/tt0/tw0/tm1/th2/ts1/tb4" frameborder="0" width="89" height="31" allowtransparency="true"></iframe>
+
+                    </div>
+
+                    <div class="moon">
+                        <div id="musicplayer">
+                                
+                                <img style="width:150px;float:right;" src="decor/saturn1.gif">
+
+                            <div>
+                            <marquee scrollamount="4" class="songtitle"></marquee>
+                            </div>
+
+
+                            <table class="controls">
+                                <tr>
+                                    <td>
+                                        <div class="prev-track playbtn" onclick="prevTrack()">&#9198;</div>
+                                    </td>
+                                    <td>
+                                        <div class="playpause-track playbtn" onclick="playpauseTrack()" >&#9205;</div>
+                                    </td>
+                                    <td>
+                                        <div class="next-track playbtn" onclick="nextTrack()">&#9197;</div>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div class="seeking">
+                                <div class="current-time">00:00</div>
+
+                                <input type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
+
+                                <div class="total-duration">0:00</div>
+                            </div>
+
+                            <audio id="music" src=""></audio> 
+                        </div>
+                    </div>
+
+                    <a title="Net Neighbors" href="/buttons.html"><img style="image-rendering:smooth;width:230px;border:var(--border);box-shadow:var(--shadow);" src="decor/solarsys2.gif"></a>
+                    
                 </div>
-                
-                <div class="capsule">
-                
-                <p style="text-align: center;">Coded by <span title="That's me">Leviathren</span> ✧ Hosted on <a href="https://neocities.org/" target="_blank">Neocities</a> &copy; 2023</p><p style="text-align: center;">Deployed via <a href="https://github.com/leviathren/ABYSSAL" target="_blank">Github</a> using <a href="https://missmoss.neocities.org/" target="_blank">Miss Moss's</a> <a href="https://github.com/burned-salmon/deploy-to-neocities-template" target="_blank">template</a></p>
-                
-                </div>
-                
+
             </div>
-            
-            <div class="rightfield">
-                
-                <nav class="capsule">
-                    
-                    <h3>Pathfinder</h3>
-                    
-                    <button class="tablinks" onclick="openTab(event, 'Me')">Me</button>
-                    <button class="tablinks" onclick="openTab(event, 'You')">You</button>
-                    <button class="tablinks" onclick="openTab(event, 'Site')">Site</button>
-                    <button class="tablinks" onclick="openTab(event, 'Seasonal')">Seasonal</button>
-                    
-                    <div id="Me" class="capsule tabcontent">
-                        <span class="close">Me ˖ ｡˖ ࣪ ⊹⋆.˚<img src="decor/blacksparkle.gif" title="Close" onclick="this.parentNode.parentNode.style.display = 'none'"></span>
-                        <ul>
-                        <li><a title="Curious about me?" href="about.html">About</a></li>
-                        <li><a title="Handmade stickers here!" href="https://novision.co" target="_blank">Sticker Shop</a></li>
-                        <li><a title="Thing's I've made." href="crafts.html">Craft Studio</a></li>
-                        <li><a title="Thoughts." href="blog.html">Blog</a></li>
-                        <li><a title="What I'm listening to." href="music.html">CD Player</a></li>
-                            <li><a title="My guitar pixel club!" href="hallofrock.html">Hall of Rock</a></li>
-                        </ul>
-                    </div>
-
-                    <div id="You" class="capsule tabcontent">
-                        <span class="close">You ˖ ｡ ࣪ ⊹⋆.˚<img src="decor/blacksparkle.gif" title="Close" onclick="this.parentNode.parentNode.style.display = 'none'"></span>
-                        <ul>
-                        <li><a title="Free materials for you to use." href="f2u.html">F2U</a></li>
-                        <li><a title="IMAGE HEAVY. Check out these cool sites!" href="buttons.html">Net Neighbors</a></li>
-                        <li><a title="Pixel clubs I'm in." href="pixels.html">Pixel Clubs</a></li>
-                        <li><a title="A bookmark page with links off this site." href="links.html">Surf the Web</a></li>
-                        <li><a title="Stamps, buttons, blinkies, etc." href="collections.html">Web Graphics</a></li>
-                        <li><a title="Sign your soul away - or say something nice." href="guest.html">Guestbook</a></li>
-                        </ul>
-                    </div>
-
-                    <div id="Seasonal" class="capsule tabcontent">
-                        <span class="close">Seasonal ⊹⋆.˚<img src="decor/blacksparkle.gif" title="Close" onclick="this.parentNode.parentNode.style.display = 'none'"></span>
-                        <ul>
-                        <li><a title="Love on the web." href="val24.html">My Valentine</a></li>
-                        <li><a title="Care for a scare?" href="haunt.html">Sleepy Hollow</a></li>
-                        <li><a href="https://32bit.cafe/holidays2023/display/" target="_blank">32Bitmas</a></li>
-                        </ul>
-                    </div>
-                    
-                    <div id="Site" class="capsule tabcontent">
-                        <span class="close">Site ˖ ｡˖ ࣪ .˚<img src="decor/blacksparkle.gif" title="Close" onclick="this.parentNode.parentNode.style.display = 'none'"></span>
-                        <ul>
-                        <li><a title="What's new." href="updates.html">Newsletter</a></li>
-                        <li><a title="Old themes and layouts." href="layouts.html">Archives</a></li>
-                        <li><a title="If you don't wanna get lost." href="sitemap.html">Sitemap</a></li>
-                        <li><a href="credits.html">Info &amp; Credits</a></li>
-                        </ul>
-                    </div>
-                    
-                </nav>
-                
-                <button id="theme" onclick="toggleTheme('light')" title="Brighten things up.">Face the Sun?</button>
-                
-                <div id="time" class="capsule">
-                    
-                    <h3>UTC</h3>
-                    <iframe src="https://free.timeanddate.com/clock/ia7pxwvj/n1440/fn12/fs12/fc969696/tct/pct/ahl/tt0/tw0/tm1/th2/ts1/tb4" frameborder="0" width="89" height="31" allowtransparency="true"></iframe>
-
-                    <hr>
-                    
-                    <h3>Abyssal Time</h3>
-                    <iframe src="https://free.timeanddate.com/clock/ia7pxwvj/n224/fn12/fs12/fc969696/tct/pct/ahl/tt0/tw0/tm1/th2/ts1/tb4" frameborder="0" width="89" height="31" allowtransparency="true"></iframe>
-
-                </div>
-                
-                <div id="lastfm" class="capsule">
-                    
-                    <h3>Last Played</h3>
-                    
-                    <img id="album-cover">
-                    
-                    <p class="fm"><span class="fmicon">&#x266B; </span><span id="track"></span></p>
-                    <p class="fm"><span class="fmicon">&#128483;</span><span id="artist"></span></p>
-                    <p id="date"></p>
-                    <p id="controls"><span id="refresh" title="Refresh" onclick="window.location.reload()">&#10227;</span><span id="heart"></span></p>
-                    
-                </div>
-                
-            </div>
-            
-            <div id="depths"></div>
-            
         </div>
-    
+
+
         <!----- SCRIPTS ----->
         
         <!----- HOLLOW KNIGHT CURSORS by Newty
         http://www.rw-designer.com/cursor-set/hollow-knight ----->
-        
-        <!----- STAR CURSORS by EdibleInk
-        http://www.rw-designer.com/cursor-set/star-1 ----->
         
         <!----- STYLE MY TOOLTIPS by Malihu
         https://manos.malihu.gr/style-my-tooltips-jquery-plugin/ ----->
@@ -292,55 +239,66 @@ Javascript sources and credits at the end
         
         <!----- ROTATING STARS by Lucas Bebber
         https://codepen.io/lbebber/pen/xbZKvQ ----->
-        <script>$(document).ready(function(){
-  var stars=800;
-  var $stars=$(".stars");
-  var r=800;
-  for(var i=0;i<stars;i++){
-    var $star=$("<div/>").addClass("star");
-    $stars.append($star);
-  }
-  $(".star").each(function(){
-    var cur=$(this);
-    var s=0.2+(Math.random()*1);
-    var curR=r+(Math.random()*300);
-    cur.css({ 
-      transformOrigin:"0 0 "+curR+"px",
-      transform:" translate3d(0,0,-"+curR+"px) rotateY("+(Math.random()*360)+"deg) rotateX("+(Math.random()*-50)+"deg) scale("+s+","+s+")"
-       
-    })
-  })
-})</script>
-        
+        <script>
+        $(document).ready(function(){
+        var stars=800;
+        var $stars=$(".stars");
+        var r=800;
+        for(var i=0;i<stars;i++){
+            var $star=$("<div/>").addClass("star");
+            $stars.append($star);
+        }
+        $(".star").each(function(){
+            var cur=$(this);
+            var s=0.2+(Math.random()*1);
+            var curR=r+(Math.random()*300);
+            cur.css({ 
+            transformOrigin:"0 0 "+curR+"px",
+            transform:" translate3d(0,0,-"+curR+"px) rotateY("+(Math.random()*360)+"deg) rotateX("+(Math.random()*-50)+"deg) scale("+s+","+s+")"
+            
+            })
+        })
+        })
+        </script>
+
         <!----- TOGGLEABLE TABS by W3schools
         https://www.w3schools.com/howto/howto_js_tabs.asp ----->
-        <script>function openTab(evt, tabName) {
-          // Declare all variables
-          var i, tabcontent, tablinks;
+        <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            document.getElementById(tabName).classList.toggle("tabshow");
 
-          // Get all elements with class="tabcontent" and hide them
-          tabcontent = document.getElementsByClassName("tabcontent");
-          for (i = 0; i < tabcontent.length; i++) {
-            tabcontent[i].style.display = "none";
-          }
+          // Close the dropdown if the user clicks outside of it
+            window.onclick = function(event) {
+            if (!event.target.matches('.tablinks')) {
+                var dropdowns = document.getElementsByClassName("tabcontent");
+                var i;
+                for (i = 0; i < dropdowns.length; i++) {
+                var openDropdown = dropdowns[i];
+                if (openDropdown.classList.contains('tabshow')) {
+                    openDropdown.classList.remove('tabshow');
+                }
+                }
+            }
+            }
+            
+        }
+        </script>
 
-          // Get all elements with class="tablinks" and remove the class "active"
-          tablinks = document.getElementsByClassName("tablinks");
-          for (i = 0; i < tablinks.length; i++) {
-            tablinks[i].className = tablinks[i].className.replace(" active", "");
-          }
-
-          // Show the current tab, and add an "active" class to the button that opened the tab
-          document.getElementById(tabName).style.display = "block";
-          evt.currentTarget.className += " active";
-        }</script>
-        
-        <!----- theme switcher ----->
+        <!----- THEME SWITCHER ----->
         <script src="themes.js"></script>
+
+        <!----- CHATTABLE CSS IN HOME CSS FILE ----->
+        <script>
+                        chattable.initialize({
+                            stylesheet: "chattable.css",
+                        });
+                    </script>
+
+        <!----- CURRENT HIT COUNTER https://www.hit-counter.net/ ----->
         
         <!----- VISITOR COUNT by netfriend
-        https://netfriend.neocities.org/visitor-count/ ----->
-        <script src="visitors.js"></script>
+        https://netfriend.neocities.org/visitor-count/ <script src="visitors.js"></script> currently broken :( ----->
         
         <!----- LAST UPDATED by goblin-heart and DANNARCHY
         https://goblin-heart.net/sadgrl/learn/articles/last-update-visitors ----->
@@ -554,9 +512,6 @@ xhttp.send();
         loadTrack(track_index);
     </script>
 
-
     </body>
     
 </html>
-
-
