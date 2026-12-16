@@ -351,15 +351,6 @@ nav button:hover, nav button:focus {
     align-content: center;
 }
 
-#chattable {
-    width: 550px;
-    height: 350px;
-    border: var(--border);
-    box-shadow: var(--shadow);
-    margin-bottom: 20px;
-    overflow: scroll;
-}
-
 #statuscafe-username {
     font-style: oblique;
     margin: 5px;
